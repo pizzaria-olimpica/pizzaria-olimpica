@@ -6,7 +6,7 @@ const RestaurantHeader: React.FC = () => {
     <div className="relative">
       <div className="h-48 sm:h-64 w-full bg-gradient-to-l from-brand-300 to-brand-600 overflow-hidden">
         <img
-          src="https://ypsfoumafbfgcvrxylmw.supabase.co/storage/v1/object/public/pratos-df-pizzaria/bg_oliveira.webp"
+          src="/images/restaurant-banner.jpg"
           alt="Sabor Delivery Fácil"
           className="w-full h-full object-cover mix-blend-overlay opacity-100"
           onError={(e) => {
@@ -20,7 +20,7 @@ const RestaurantHeader: React.FC = () => {
           <div className="flex flex-col sm:flex-row items-center">
             <div className="w-24 h-24 rounded-full overflow-hidden border-4 border-white shadow-md mr-0 sm:mr-6 mb-4 sm:mb-0">
               <img
-                src="https://ypsfoumafbfgcvrxylmw.supabase.co/storage/v1/object/sign/pratos-df-pizzaria/logo_oliveira_pizzaria.png?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV8zOTM1MGJmOS03YWJiLTQwOGItYThhNy0zMGVkMzQ1ZjkyZTUiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJwcmF0b3MtZGYtcGl6emFyaWEvbG9nb19vbGl2ZWlyYV9waXp6YXJpYS5wbmciLCJpYXQiOjE3NTg1ODgzODMsImV4cCI6MTc5MDEyNDM4M30.HmLVwgr7y2PbpfcIAhGWsid_CZJW64SVDSLZBTuKkHk"
+                src="https://yywncszfyhfbeqzedxnn.supabase.co/storage/v1/object/public/imagens-cardapio/logo_olimpica_2.png"
                 alt="Logo"
                 className="w-full h-full object-cover"
                 onError={(e) => {
@@ -30,9 +30,9 @@ const RestaurantHeader: React.FC = () => {
               />
             </div>
             <div className="text-center sm:text-left">
-              <h1 className="text-2xl sm:text-3xl font-bold text-gray-800">Oliveira Pizzaria</h1>
-              <p className="text-gray-600 mt-1"><b>Rua Nina Zanoto, 646</b></p>
-              <p className="text-gray-600 mt-1"><b>Jd. Las Vegas - Santo André</b></p>
+              <h1 className="text-2xl sm:text-3xl font-bold text-gray-800">Pizzaria Olímpica</h1>
+              <p className="text-gray-600 mt-1"><b>Melhor Pizza de São Caetano</b></p>
+              <p className="text-gray-600 mt-1"><b>Bairro Olimpico</b></p>
               <p className="text-gray-600 mt-1"><b>&nbsp;</b></p>
               <p className="text-gray-600 mt-1">Fotos Ilustrativas Geradas Por Inteligência Artificial</p>
               <p className="text-gray-600 mt-1"><b>&nbsp;</b></p>              
